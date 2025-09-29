@@ -1,0 +1,10 @@
+---
+title: "ch10"
+editor: visual
+---
+
+
+```{r}
+
+```
+
